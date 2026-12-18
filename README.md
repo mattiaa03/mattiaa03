@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mattia 
 
-<!--
-**mattiaa03/mattiaa03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in **Data Science & Business Informatics** at the **University of Pisa**.
+I'm interested in machine learning, big data, data mining and business intelligence, and more generally in extracting useful knowledge from data to support business decisions.
 
-Here are some ideas to get you started:
+## 🛠️ Tools & technologies
+- **Languages:** Python, SQL (basic R and Java)
+- **Data & ML:** Pandas, scikit-learn, Matplotlib
+- **Big Data:** Apache Spark (PySpark)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured projects
+| Project | Course | Description |
+|---|---|---|
+| [Reputation disagreement on Google Maps](https://github.com/ludovicaconti/DDAM-PROJECT) | Distributed Data Analysis and Mining | Group project analysing Google Maps reviews with PySpark, including clustering with KMeans and Bisecting KMeans. |
+
+## 📫 Contacts
+[LinkedIn](https://www.linkedin.com/in/mattia-sette-993731301)
